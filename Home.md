@@ -6,9 +6,11 @@ Included file "test_cube_c_api.cpp" shows how to use the C API library. The exam
 
 The example program can be compiled with wither "compile.sh" or "compile.bat" with MSYS2 MINGW or Visual C++ in Windows (Command-line must be initialized with "init_env.bat" with Visual C++ (Community 2022 edition)).
 
+The library depends on few "linux" DLLs with their own licenses which don't stop using the program commercially. 
+
 ### FEEDBACK
 
-I would be interested to get feedback about this software. You can freely integrate the liberary with your audio synthesizers.
+I would be interested to get feedback about this software. You can freely integrate the library with your audio synthesizers.
 
 My email is tomas.ukkonen@iki.fi.
 
