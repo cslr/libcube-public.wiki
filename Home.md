@@ -1,8 +1,10 @@
 # Libcube-public wiki
 
-This binary release implements "parameter reduction" machine learning code. The typical audio synthesizer has large number of parameters which are difficult to tweak. The C++ implementation with binary compatible "C API" allows you to reduce the number of parameters to two or three which can be then searched more easily for new sounds (machine learning maps parameter space to lower dimensional space of "good sounds/parameters"). In a synthesizer, you can give the synthesizer preset values to the library and allow user to search for new sounds.
+This binary release implements "parameter reduction" machine learning code. The typical audio synthesizer has large number of parameters which are difficult to tweak. The C++ implementation with binary compatible "C API" allows you to reduce the number of parameters to two or three which can be then searched more easily for new sounds (machine learning maps parameter space to lower dimensional space of "good sounds/parameters"). In a VST synthesizer, you can give the synthesizer preset values to the library and allow user to search for new sounds.
 
 Included file "test_cube_c_api.cpp" shows how to use the C API library. The example uses the t-SNE algorithm for the dimension reduction which is recommended and scales O(N*log(N)) with the number of N presets. The library takes advantage of multi-core CPUs and with modern CPUs, the computations proceed quite quickly.
+
+![Example VST reduced parameters](https://github.com/cslr/libcube-public/blob/main/media/cube-vst-parameters.jpg)
 
 The example program can be compiled with wither "compile.sh" or "compile.bat" with MSYS2 MINGW or Visual C++ in Windows (Command-line must be initialized with "init_env.bat" with Visual C++ (Community 2022 edition)).
 
