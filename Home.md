@@ -8,7 +8,13 @@ Included file "test_cube_c_api.cpp" shows how to use the C API library. The exam
 
 The example program can be compiled with wither "compile.sh" or "compile.bat" with MSYS2 MINGW or Visual C++ in Windows (Command-line must be initialized with "init_env.bat" with Visual C++ (Community 2022 edition)).
 
-The library depends on few "linux" DLLs with their own licenses which don't stop using the program commercially. 
+The library depends on few "linux" DLLs with their own licenses which don't stop using the program commercially.
+
+### EXAMPLES
+
+Example sounds found from audio synth with lots of good preset values.
+
+[Example sound 1](https://github.com/cslr/libcube-public/blob/main/media/naryaloop.mp3)
 
 ### FEEDBACK
 
