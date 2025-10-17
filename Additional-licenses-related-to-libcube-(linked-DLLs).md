@@ -4,3 +4,5 @@ LibCube library links with following libraries:
 * GMP library (libgmp-10.dll): uses LGPL license which means linking to library don't make it (L)GPL so source can be closed.
 * OpenBLAS (libopenblas.dll): BSD-license, so you can use it rather freely without problems.
 * Libwinpthread-1.dll: [MIT](https://spdx.org/licenses/MIT.html) AND [BSD-3-Clause-Clear](https://spdx.org/licenses/BSD-3-Clause-Clear.html), so can be used freely.
+
+The libCube binaries (DLL and support and header files) are licensed with MIT license.
