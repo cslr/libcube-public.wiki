@@ -16,6 +16,8 @@ Example sounds found from audio synth with lots of good preset values.
 
 [Example sound 1](https://github.com/cslr/libcube-public/blob/main/media/naryaloop.mp3)
 
+[Example sound 2](https://github.com/cslr/libcube-public/blob/main/media/noisybassloop.mp3)
+
 ### FEEDBACK
 
 I would be interested to get feedback about this software. You can freely integrate the library with your audio synthesizers.
