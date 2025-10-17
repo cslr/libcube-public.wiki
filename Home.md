@@ -20,7 +20,7 @@ Example sounds found from audio synth with lots of good preset values.
 
 YouTube video example showing how libcube can find good sounds from real commercial VST2 synthesizer (Sylent1).
 
-[YouTube example vidoe](https://www.youtube.com/watch?v=uSAzedM0fJ0)
+[YouTube example video](https://www.youtube.com/watch?v=uSAzedM0fJ0)
 
 ### FEEDBACK
 
