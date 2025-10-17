@@ -18,6 +18,10 @@ Example sounds found from audio synth with lots of good preset values.
 
 [Example sound 2](https://github.com/cslr/libcube-public/blob/main/media/noisybassloop.mp3)
 
+YouTube video example showing how libcube can find good sounds from real commercial VST2 synthesizer (Sylent1).
+
+[YouTube example vidoe](https://www.youtube.com/watch?v=uSAzedM0fJ0)
+
 ### FEEDBACK
 
 I would be interested to get feedback about this software. You can freely integrate the library with your audio synthesizers.
